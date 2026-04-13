@@ -1,0 +1,6 @@
+Name: nivashini
+Description:
+A mobile application that connects farmers directly with buyers to eliminate middlemen and improve profits.
+
+Contribution:
+Developed key features of the application and contributed to user interface design and testing.
